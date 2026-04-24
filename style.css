@@ -1,0 +1,397 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing:border-box; 
+    text-decoration:none;
+    border: none;
+    outline: none;
+    font-family:popins, sans-serif;
+}
+body {
+    padding-top: 60px;
+}
+.logo { font-size: 24px;
+    margin-left: 2px;
+color:rgb(255, 191, 0);
+font-family:Arial, Helvetica, sans-serif;}
+
+/* header style*/
+header  {
+     position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    padding: 10px 50px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgb(35, 116, 183);
+    z-index:100
+}
+ .Navigation {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        padding: 15px;
+        border-radius: 10px;
+        background-color: beige;
+    }
+
+ 
+.Navigation a {
+    margin-left: 20px;
+     font-size: 16px;
+     color:black;
+
+}
+.Navigation a:hover {
+    color:aqua;
+}
+.Navigation.active {
+    display: flex;
+}
+
+.menu-icon { 
+display: flex;
+flex-direction: column ;
+gap: 5px;
+
+}
+.menu-icon span {
+    width: 25px;
+    height: 3px;
+    background: aliceblue;
+    border-radius: 5px;
+}
+
+/*PROFIL Style*/
+h2 {
+    border-bottom: 3px solid white;
+    padding: 5px;
+    color:rgb(35, 116, 183);
+    font-size: 24px;
+}
+.June span {
+    font-size: 20px;
+    white-space: nowrap;
+    display: inline-block;
+    
+}
+
+.t {color:rgb(255, 191, 0);
+    font-weight: bold;
+}
+ .t1 {color: chocolate;
+    font-weight: bold;
+
+}
+.t2 {color:rgb(255, 191, 0);
+    font-weight: bold;}
+
+.June {
+  display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    line-height: 1.3;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.content0 {
+ display: flex;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 20px;
+    text-align: justify;
+    margin-top: 1.5%;
+}
+
+.picture {
+    width: 70%;
+    height: 300px;
+    border-radius: 40%;
+    overflow: hidden;
+    border: 4px solid rgb(255, 191, 0);
+    display:flex; 
+    width: 350px;
+    height: 350px;
+    flex-shrink: 0;  
+}
+
+.picture img {
+ object-fit:cover;
+}
+
+.contact-icons {
+    display: flex;
+    gap: 20%;
+    margin-left: 20%;
+    
+}
+.contact-icons #mail {
+   display: inline-block;
+    padding: 2px 4px;
+    background-color:rgb(97, 141, 160);
+    Border:rgb(255, 191, 0),solid 2px;
+    border-radius: 20px;    
+}
+
+.contact-icons #phone {
+display: inline-block;
+    padding: 3px 4px;
+    Border:rgb(255, 191, 0),solid 2px;
+    border-radius: 20px; 
+    width: 60px; 
+    height: 50px;  
+}
+
+.contact-icons #linkedin {
+    display: inline-block;
+    padding: 7px 10px ;
+    background-color:rgb(211, 225, 231);
+    Border:rgb(255, 191, 0),solid 2px;
+    border-radius: 20px;   
+    width: 50px; 
+    height: 50px; 
+ 
+}
+.cv { 
+   display: inline-block;
+    padding: 12px 25px;
+    background-color:rgb(8, 83, 121);
+    Border:rgb(255, 191, 0),solid;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 35%;
+    margin-top: 70px;
+} 
+.cv:hover {color:aqua;
+    transform: translateY(-3px);
+}
+
+
+/* Style Skills*/
+   .Bar {
+  margin: 20px 0;
+}
+
+
+span {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.progress {
+  width: 100%;
+  height: 10px;
+  background-color:rgb(97, 141, 160);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background-color:chocolate;
+  animation: fillBar 2s ease-in-out forwards;
+}
+
+@keyframes fillBar {
+  from {
+    width: 0;
+  }
+}
+
+
+.fill.bio {
+  width: 90%;
+}
+.fill.lab {
+    width: 90%;
+}
+.fill.leader {
+    width: 80%;
+}
+.fill.project {
+    width: 60%;
+}
+
+
+.fill.html {
+    width: 90%;
+}
+
+.fill.css {
+    width: 90%;
+}
+
+.fill.js {
+    width: 70%;
+}
+.Skills-container {
+  display: flex;
+  gap: 40px;
+  margin-bottom:10% ;
+}
+.col {
+width:50%;
+display: inline-block;
+padding: 12px 25px;
+background-color:white;
+ Border:rgb(255, 191, 0),solid;
+ text-decoration: none;
+ border-radius: 30px;
+ font-size: 16px;
+font-weight: bold;
+margin: 0 auto;
+}
+
+h1 { color: rgb(255, 191, 0);
+    align-items: center;
+}
+
+.skills-text { margin-left: 10%;
+}
+.skills-text h1 {margin-left: 35%;}
+
+p { font-size: 18px;}
+
+
+/*Bachelor style*/
+.edu{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.bachelor {  display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.hat {
+   width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+.degree {
+    padding: 12px 25px;
+    background-color:rgb(255, 191, 0);
+    Border:rgb(35, 116, 183),solid;
+    border-radius: 30px;   
+}
+
+.degree a {
+    color: white;
+    font-weight: bold;
+}
+.degree:hover a {
+ color:rgb(35, 116, 183);}
+
+ .degree:hover {
+    transform:translate(-3px);
+ }
+#Education {
+    margin-left: 30%;
+}
+
+
+
+/*Certifications Style*/
+
+.certificate {
+padding: 12px;
+background-color:white;
+ Border:rgb(255, 191, 0),solid;
+ text-decoration: none;
+ border-radius: 10px;
+font-weight: bold;
+height: 143px;
+width:180px
+}
+
+.content1 {
+    display:flex ;
+    margin: 0,auto;
+    gap:20px;
+    padding: 20px;
+}
+.content2 {
+    display:flex ;
+    margin: 0,auto;
+    gap:20px;
+    padding:20px;
+}
+
+.log { display: inline-block;
+    padding: 12px 25px;
+    background-color:rgb(99, 158, 190);
+    Border:chocolate,solid;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 70px;
+}
+
+.certifications {
+     margin-bottom: 7%;
+}
+
+/*style pour menu Contact*/
+#Contact {
+    background-color:aliceblue;
+    color:white;
+}
+.content3 {
+    margin-left: 35%;
+    margin-right:35%;
+    background-color:rgb(99, 158, 190);
+    border-radius: 5px;
+    border: 5px, rgb(35, 116, 183), solid;
+}
+    
+    .nom {
+        display:flex;
+        gap: 30px;
+        width:40px;
+    }
+    .zone {
+        display:flex;
+        flex-direction:column;
+    }
+    #sujet {
+        width: 91%;    
+    }
+#submit {margin-left: 37%;}
+.contact {
+    margin-left: 11%;
+    margin-bottom: 5%;
+}
+#h2 {margin-left: 11%;
+color:rgb(255, 191, 0);}  
+
+/*style pour le pied de page*/
+footer{
+    display: flex;
+    background-color:beige;
+    font-size: 12px;
+}
+footer a {
+    margin-left: 60%;
+    gap:30px;
+    text-decoration: none;
+    color: rgb(255, 191, 0);
+}
+.design {
+    font-size: 12px;
+}
