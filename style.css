@@ -218,10 +218,10 @@ span {
     width: 90%;
 }
 .fill.leader {
-    width: 80%;
+    width: 75%;
 }
 .fill.project {
-    width: 60%;
+    width: 75%;
 }
 
 
@@ -343,7 +343,7 @@ width:180px
     margin-top: 70px;
 }
 
-.certifications {
+#certifications {
      margin-bottom: 7%;
 }
 
